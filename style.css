@@ -41,6 +41,9 @@ nav{
 
 body .container{
     display: flex;
+    /* max-width: 600px; */
+    /* margin: 130px;  */
+    padding: 0 16px;
     justify-content: center;
     align-items: center;
     flex-direction: column;
@@ -63,7 +66,8 @@ body .container form{
 
 .search-bar{
     padding: 20px 20px 20px 50px;
-    width: 650px;
+    width: 100%;
+    max-width: 580px;
     height: 45px;
     border-color: lightgray;
     border-style: solid;
@@ -75,7 +79,9 @@ body .container form{
 }
 
 .search-bar-container {
+    width: 580px;
     position: relative;
+
 }
 .search-bar-container i{
     color: rgb(182, 180, 180);
@@ -86,6 +92,8 @@ body .container form{
 
 .button-container{
     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
 }
 
@@ -111,4 +119,65 @@ body .container form{
     text-decoration: underline;
 }
 
+
+.advanced-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* forces everything left */
+    gap: 8px;
+    margin: 15px;
+}
+
+.advanced-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    
+}
+
+.advanced-container  label {
+    width: 230px;
+    font-size: 17px;
+}
+
+/* Input width controlled to prevent full-screen stretching */
+.advanced-container .advanced-row input {
+    width: 500px;
+    padding: 8px 10px;
+}
+
+h3 {
+    color: red;
+    font-size: 20px;
+    margin-left: 15px;
+}
+
+.advanced-container{
+    margin: 20px;
+}
+
+#search-button{
+    margin-top: 15px;
+    padding: 8px 15px;
+    background-color: #1d8eff;
+    border: 1px solid #0b368d;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+@media  screen and (max-width: 768px){
+    body .container img{
+        width: 300px;
+    }
+    body .container{
+        margin: 0 auto;
+        padding: 0px;
+
+    }
+    .search-bar-container {
+        width: 150%;
+        max-width: 600px;
+    }
+}
 
